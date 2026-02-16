@@ -7,6 +7,7 @@ Silakan gunakan format berikut:<br>
 
 Berikut adalah daftar Volunter yang diterima:
 * Oon Arfiandwi, [oo.or.id](https://oo.or.id).
+* LatPram, [Linkedin](https://www.linkedin.com/in/farhan-nawwafal-pramudia-858a44287/).
 
 <br>
 Sampai bertemu nanti!
